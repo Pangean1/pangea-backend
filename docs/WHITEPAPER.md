@@ -6,7 +6,7 @@
 
 > 📲 [PANGEA APP - QR](PangeaQR.jpg)
 
-> 🎥 PANGEA Demo video: https://youtube.com/shorts/sWp-1RhcatA
+> 🎥 PANGEA Demo video: https://youtube.com/shorts/408UvedY26A
 
 ---
 
